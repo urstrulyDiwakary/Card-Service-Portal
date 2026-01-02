@@ -1,7 +1,7 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
-import { insertPaymentSchema } from "@shared/schema";
+import { insertPaymentSchema, insertCardSchema } from "@shared/schema";
 import { z } from "zod";
 
 export async function registerRoutes(

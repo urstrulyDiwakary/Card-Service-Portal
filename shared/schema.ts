@@ -37,6 +37,7 @@ export const cards = pgTable("cards", {
   minimumPayment: real("minimum_payment").notNull(),
   paymentDueDate: text("payment_due_date").notNull(),
   isActive: boolean("is_active").notNull().default(true),
+  isPrimary: boolean("is_primary").notNull().default(false),
   rewardsPoints: integer("rewards_points").notNull().default(0),
 });
 
